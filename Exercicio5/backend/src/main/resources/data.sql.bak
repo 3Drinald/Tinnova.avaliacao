@@ -1,0 +1,11 @@
+INSERT INTO veiculo (veiculo, marca, ano, descricao, vendido, created, updated) VALUES
+('Civic', 'Honda', 2015, 'Automatico', false, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('Corolla', 'Toyota', 2010, 'Conservado', true, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('Gol', 'Volkswagen', 1999, 'Popular', false, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('Uno', 'Fiat', 2003, 'Compacto', false, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('HB20', 'Hyundai', 2020, 'Novo', true, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('Ka', 'Ford', 2012, 'Economico', false, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('Onix', 'Chevrolet', 2018, 'Flex', false, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('Logan', 'Renault', 2016, 'Sedan confortavel', true, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('Fit', 'Honda', 2009, 'Compacto e versatil', false, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('Fusion', 'Ford', 2011, 'Luxo', false, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
